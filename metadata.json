@@ -1,0 +1,6 @@
+{
+  "name": "BAPS Sarangpur Smart 3D Campus Navigation",
+  "description": "Smart 3D Campus Navigation & Exploration System for BAPS Swaminarayan Mandir, Sarangpur with live GPS routing, 3D views, and map calibration.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
