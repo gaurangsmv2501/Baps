@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BAPS Sarangpur - Smart 3D Campus Navigation</title>
+    <meta name="description" content="Explore, navigate, and experience BAPS Swaminarayan Mandir, Sarangpur with 3D campus views, live GPS navigation, and destination guide." />
+    <script type="text/javascript">
+      // Single Page Apps for GitHub Pages
+      // Redirects any 404 to index.html with route preserved
+      var segmentCount = 1;
+      var l = window.location;
+      if (l.pathname.split('/')[1] && l.pathname.split('/')[1] !== 'Baps') {
+        // if custom domain or different structure
+      }
+      // Simple redirect fallback
+      if (l.search[1] === '/' ) {
+        var decoded = l.search.slice(1).split('&').map(function(s) { 
+          return s.replace(/~and~/g, '&')
+        }).join('?');
+        window.history.replaceState(null, null,
+            l.pathname.slice(0, -1) + decoded + l.hash
+        );
+      }
+    </script>
+    <script type="module" crossorigin src="./assets/index.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
